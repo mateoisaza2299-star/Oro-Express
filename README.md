@@ -13,7 +13,7 @@ npm run build
 npm run preview
 ```
 
-La base pública está en `vite.config.ts`: `/Oro-Express/`.
+La base pública está en `vite.config.ts`: `/`.
 
 ## Páginas
 

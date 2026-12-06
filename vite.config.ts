@@ -3,7 +3,7 @@ import react from "@vitejs/plugin-react";
 import { VitePWA } from "vite-plugin-pwa";
 import { defineConfig } from "vite";
 
-const base = "/Oro-Express/";
+const base = "/";
 
 export default defineConfig({
   base,
