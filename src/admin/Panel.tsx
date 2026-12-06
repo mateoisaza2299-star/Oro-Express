@@ -118,7 +118,7 @@ export default function Panel() {
 /** Acepta "esteban" o un correo completo. Sin @ se completa con el dominio interno del panel. */
 function aCorreo(entrada: string): string {
   const valor = entrada.trim().toLowerCase();
-  return valor.includes("@") ? valor : `${valor}@salem.com`;
+  return valor.includes("@") ? valor : `${valor}@2026.com`;
 }
 
 function Login({ aviso, onEntrar }: { aviso: string; onEntrar: (correo: string, password: string) => Promise<void> }) {
